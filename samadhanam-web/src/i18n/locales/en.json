@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "home": "Home",
+    "report": "Report Issue",
+    "track": "Track Complaint",
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "admin": "Admin",
+    "logout": "Logout"
+  },
+  "home": {
+    "title": "SAMADHANAM",
+    "tagline": "Empowering Citizens, Engineering Smarter Cities",
+    "description": "Your voice matters. Report civic issues, track resolutions, and help build better communities.",
+    "reportBtn": "Report an Issue",
+    "trackBtn": "Track Complaint",
+    "stats": {
+      "complaints": "Complaints Filed",
+      "resolved": "Resolved",
+      "cities": "Cities Covered"
+    }
+  },
+  "report": {
+    "title": "Report a Civic Issue",
+    "description": "Help us improve your city by reporting issues you encounter.",
+    "category": "Category",
+    "location": "Location",
+    "descriptionLabel": "Describe the Issue",
+    "uploadMedia": "Upload Photo/Video",
+    "submit": "Submit Report",
+    "success": "Complaint submitted successfully!",
+    "complaintId": "Your Complaint ID"
+  },
+  "track": {
+    "title": "Track Your Complaint",
+    "placeholder": "Enter your Complaint ID",
+    "search": "Track",
+    "status": {
+      "submitted": "Submitted",
+      "under_review": "Under Review",
+      "assigned": "Assigned",
+      "in_progress": "In Progress",
+      "resolved": "Resolved",
+      "escalated": "Escalated",
+      "rejected": "Rejected"
+    }
+  },
+  "dashboard": {
+    "title": "Official Dashboard",
+    "overview": "Overview",
+    "pending": "Pending",
+    "inProgress": "In Progress",
+    "resolved": "Resolved",
+    "escalated": "Escalated"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  }
+}
